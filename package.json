@@ -1,0 +1,14 @@
+{
+  "name": "hubspot-agent",
+  "version": "1.0.0",
+  "description": "HubSpot CRM data specialist for Work Agent",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "refresh": "node refresh-cache.js",
+    "forecast": "node calculate-forecast.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  }
+}
